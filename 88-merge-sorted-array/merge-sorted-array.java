@@ -14,7 +14,6 @@ class Solution {
                 i--;
             }
         }
-
        while(j>=0){
         nums1[idx]=nums2[j];
         idx--;
