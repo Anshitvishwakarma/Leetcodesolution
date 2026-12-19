@@ -8,8 +8,7 @@ class Solution {
              return new int []{i+1,j+1};
             }
             if(sum>target){
-                j--;
-            }else{
+j--;            }else{
                 i++;
             }
           
